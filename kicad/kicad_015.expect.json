@@ -1,0 +1,168 @@
+{
+  "board": "kicad_015",
+  "height": 345.65000000000003,
+  "pack": "kicad 2026.12.16",
+  "parts": [
+    {
+      "footprint": "Button_Switch_SMD:SW_DIP_SPSTx02_Slide_KingTek_DSHP02TS_W7.62mm_P1.27mm",
+      "kind": "switch",
+      "model": "SW_DIP_SPSTx02_Slide_KingTek_DSHP02TS_W7.62mm_P1.27mm",
+      "place": "inside, top, rotated 0",
+      "ref": "SW1",
+      "side": ""
+    },
+    {
+      "footprint": "Button_Switch_THT:SW_Slide_SPDT_Angled_CK_OS102011MA1Q",
+      "kind": "switch",
+      "model": "SW_Slide_SPDT_Angled_CK_OS102011MA1Q",
+      "place": "N edge, out 2 mm, top, rotated 180",
+      "ref": "SW2",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Dsub:DSUB-25_Socket_Vertical_P2.77x2.84mm",
+      "kind": "dsub",
+      "model": "DSUB-25_Socket_Vertical_P2.77x2.84mm",
+      "place": "inside, top, rotated 90",
+      "ref": "J1",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_FFC-FPC:Hirose_FH12-19S-0.5SH_1x19-1MP_P0.50mm_Horizontal",
+      "kind": "fpc",
+      "model": "Hirose_FH12-19S-0.5SH_1x19-1MP_P0.50mm_Horizontal",
+      "place": "E edge, flush, top, rotated 90",
+      "ref": "J2",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_FFC-FPC:TE_1-84953-6_1x16-1MP_P1.0mm_Horizontal",
+      "kind": "fpc",
+      "model": "TE_1-84953-6_1x16-1MP_P1.0mm_Horizontal",
+      "place": "S edge, in 1 mm, top, rotated 0",
+      "ref": "J3",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_IDC:IDC-Header_2x12_P2.54mm_Vertical_SMD",
+      "kind": "fpc",
+      "model": "IDC-Header_2x12_P2.54mm_Vertical_SMD",
+      "place": "inside, bottom, rotated 180",
+      "ref": "J4",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_GMSTB:PhoenixContact_GMSTBVA_2,5_9-G_1x09_P7.50mm_Vertical",
+      "kind": "terminal",
+      "model": "PhoenixContact_GMSTBVA_2,5_9-G_1x09_P7.50mm_Vertical",
+      "place": "inside, top, rotated 270",
+      "ref": "J5",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_13-GF-3.5_1x13_P3.50mm_Vertical_ThreadedFlange",
+      "kind": "terminal",
+      "model": "PhoenixContact_MCV_1,5_13-GF-3.5_1x13_P3.50mm_Vertical_ThreadedFlange",
+      "place": "inside, top, rotated 0",
+      "ref": "J6",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MC:PhoenixContact_MCV_1,5_9-G-3.81_1x09_P3.81mm_Vertical",
+      "kind": "terminal",
+      "model": "PhoenixContact_MCV_1,5_9-G-3.81_1x09_P3.81mm_Vertical",
+      "place": "inside, bottom, rotated 90",
+      "ref": "J7",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MC:PhoenixContact_MC_1,5_5-G-3.5_1x05_P3.50mm_Horizontal",
+      "kind": "terminal",
+      "model": "PhoenixContact_MC_1,5_5-G-3.5_1x05_P3.50mm_Horizontal",
+      "place": "W edge, out 2 mm, top, rotated 270",
+      "ref": "J8",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MC_HighVoltage:PhoenixContact_MC_1,5_10-GF-5.08_1x10_P5.08mm_Horizontal_ThreadedFlange_MountHole",
+      "kind": "terminal",
+      "model": "PhoenixContact_MC_1,5_10-GF-5.08_1x10_P5.08mm_Horizontal_ThreadedFlange_MountHole",
+      "place": "N edge, flush, under the part before it, bottom, rotated 0",
+      "ref": "J9",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBVA_2,5_12-G-5,08_1x12_P5.08mm_Vertical",
+      "kind": "terminal",
+      "model": "PhoenixContact_MSTBVA_2,5_12-G-5,08_1x12_P5.08mm_Vertical",
+      "place": "inside, top, rotated 180",
+      "ref": "J10",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTBV_2,5_4-GF_1x04_P5.00mm_Vertical_ThreadedFlange_MountHole",
+      "kind": "terminal",
+      "model": "PhoenixContact_MSTBV_2,5_4-GF_1x04_P5.00mm_Vertical_ThreadedFlange_MountHole",
+      "place": "inside, top, rotated 270",
+      "ref": "J11",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_MSTB:PhoenixContact_MSTB_2,5_6-GF-5,08_1x06_P5.08mm_Horizontal_ThreadedFlange",
+      "kind": "terminal",
+      "model": "PhoenixContact_MSTB_2,5_6-GF-5,08_1x06_P5.08mm_Horizontal_ThreadedFlange",
+      "place": "inside, bottom, rotated 0",
+      "ref": "J12",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_Phoenix_SPT:PhoenixContact_SPT_5_11-H-7.5-ZB_1x11_P7.5mm_Horizontal",
+      "kind": "terminal",
+      "model": "PhoenixContact_SPT_5_11-H-7.5-ZB_1x11_P7.5mm_Horizontal",
+      "place": "inside, top, rotated 90",
+      "ref": "J13",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_PinHeader_1.27mm:PinHeader_2x01_P1.27mm_Vertical",
+      "kind": "header",
+      "model": "PinHeader_2x01_P1.27mm_Vertical",
+      "place": "inside, top, rotated 180",
+      "ref": "J14",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical",
+      "kind": "header",
+      "model": "PinHeader_2x10_P2.54mm_Vertical",
+      "place": "inside, bottom, rotated 270",
+      "ref": "J15",
+      "side": ""
+    },
+    {
+      "footprint": "Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical",
+      "kind": "header",
+      "model": "PinSocket_2x10_P2.00mm_Vertical",
+      "place": "inside, top, rotated 0",
+      "ref": "J16",
+      "side": ""
+    },
+    {
+      "footprint": "TerminalBlock_Altech:Altech_AK300_1x10_P5.00mm_45-Degree",
+      "kind": "terminal",
+      "model": "Altech_AK300_1x10_P5.00mm_45-Degree",
+      "place": "inside, top, rotated 90",
+      "ref": "J17",
+      "side": ""
+    },
+    {
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal",
+      "kind": "terminal",
+      "model": "TerminalBlock_Phoenix_MPT-0,5-4-2.54_1x04_P2.54mm_Horizontal",
+      "place": "inside, bottom, rotated 180",
+      "ref": "J18",
+      "side": ""
+    }
+  ],
+  "width": 355.65000000000003
+}
